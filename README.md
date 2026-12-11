@@ -96,6 +96,7 @@ To automatically sync your LeetCode submissions directly to a GitHub repository 
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/shivamchaudhary308/Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/shivamchaudhary308/Leetcode/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/shivamchaudhary308/Leetcode/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
+| [3100-water-bottles-ii](https://github.com/shivamchaudhary308/Leetcode/tree/master/3100-water-bottles-ii) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/shivamchaudhary308/Leetcode/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/shivamchaudhary308/Leetcode/tree/master/3591-check-if-any-element-has-prime-frequency) |
 ## String
@@ -240,6 +241,7 @@ To automatically sync your LeetCode submissions directly to a GitHub repository 
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/shivamchaudhary308/Leetcode/tree/master/1945-sum-of-digits-of-string-after-convert) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/shivamchaudhary308/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/shivamchaudhary308/Leetcode/tree/master/2180-count-integers-with-even-digit-sum) |
+| [3100-water-bottles-ii](https://github.com/shivamchaudhary308/Leetcode/tree/master/3100-water-bottles-ii) |
 ## Linked List
 |  |
 | ------- |
